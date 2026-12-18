@@ -1,5 +1,7 @@
 # simquake
 
+[![CI](https://github.com/davidchristopherst/simquake/actions/workflows/ci.yml/badge.svg)](https://github.com/davidchristopherst/simquake/actions/workflows/ci.yml)
+
 Deterministic simulation testing for asyncio.
 
 I've made this project because the worst bugs in networked code are the ones you can't reproduce. A machine dies at just the wrong moment, a message shows up late, and by the time you look at the logs it's gone.
